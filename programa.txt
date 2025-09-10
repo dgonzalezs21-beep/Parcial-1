@@ -1,0 +1,5 @@
+INSERT estudiante Juan 2025-12345;
+INSERT curso Compiladores SIS30;
+SHOW estudiante Juan;
+SHOW curso SIS305;
+INSERT curso MaloCurso ABC12;
